@@ -1,0 +1,35 @@
+h1{
+    font-family:Gill Sans MT;
+    text-align: center;
+}
+body{
+    background-image: url(409970.jpg);
+    background-size: cover;
+}
+img{
+    align-items: center;
+    border-radius: 20%;
+    border: 3.5px dashed white;
+}
+div{
+    text-align: center;
+}
+p{
+       font-family:sans-serif;
+      
+}
+
+h2{
+    border: 0.2cap;
+    font-size: xx-large;
+     color:darkslategrey;
+}
+button{
+    margin-left: 680px;
+    }
+hr{
+    color: black;
+}x
+nav{
+    font-size: 40px;
+}
